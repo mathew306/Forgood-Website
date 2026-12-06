@@ -176,7 +176,16 @@ button{font-family:inherit;}
   line-height:1.55;
   font-weight:300;
 }
-.hero-ctas{display:flex; gap:16px; margin-top:42px; flex-wrap:wrap;}
+.hero-trust{
+  margin-top:18px;
+  font-family:var(--font-head);
+  font-weight:600;
+  font-size:0.95rem;
+  letter-spacing:0.01em;
+  line-height:1.45;
+  color:var(--seafoam);
+}
+.hero-ctas{display:flex; gap:16px; margin-top:32px; flex-wrap:wrap;}
 
 .hero-scroll{
   position:absolute; left:var(--edge); bottom:34px; z-index:3;
@@ -189,10 +198,11 @@ button{font-family:inherit;}
   from{opacity:0; transform:translateY(22px);}
   to{opacity:1; transform:translateY(0);}
 }
-.hero h1, .hero-sub, .hero-ctas{
+.hero h1, .hero-sub, .hero-trust, .hero-ctas{
   animation:riseIn .9s cubic-bezier(.2,.7,.2,1) both;
 }
 .hero-sub{animation-delay:.14s;}
+.hero-trust{animation-delay:.2s;}
 .hero-ctas{animation-delay:.26s;}
 
 /* ---------- SUBPAGE HERO ---------- */
@@ -206,6 +216,16 @@ button{font-family:inherit;}
 .page-hero-inner{max-width:var(--max); margin:0 auto; position:relative; z-index:2;}
 .page-hero h1{color:var(--white); font-weight:800; font-size:clamp(2.3rem,4.6vw,3.6rem); letter-spacing:-0.01em;}
 .page-hero p{margin-top:16px; max-width:46ch; color:var(--sandy-shore); font-size:1.1rem; line-height:1.6; font-weight:300;}
+.page-hero .credential-line{
+  margin-top:18px;
+  max-width:none;
+  font-family:var(--font-head);
+  font-weight:600;
+  font-size:0.95rem;
+  letter-spacing:0.01em;
+  line-height:1.45;
+  color:var(--seafoam);
+}
 .page-hero .hero-waves{opacity:0.9;}
 
 /* ---------- QUOTE BREAK ---------- */

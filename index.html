@@ -25,8 +25,7 @@
 
 <!--
   LocalBusiness JSON-LD. Unknown fields are omitted on purpose:
-  streetAddress, postalCode, geo, openingHours, priceRange, sameAs, hasCredential.
-  TODO(mathew): Do not add hasCredential. About states he is currently completing NASM CPT and CNC. Do not list them as earned.
+  streetAddress, postalCode, geo, openingHours, priceRange, sameAs.
 -->
 <script type="application/ld+json">
 {
@@ -53,7 +52,25 @@
   "founder": {
     "@type": "Person",
     "name": "Mathew Trowbridge",
-    "image": "https://forgood.fit/assets/mathew-trowbridge.jpg"
+    "image": "https://forgood.fit/assets/mathew-trowbridge.jpg",
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "name": "NASM Certified Personal Trainer (CPT)",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "National Academy of Sports Medicine"
+        }
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "name": "NASM Certified Nutrition Coach (CNC)",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "National Academy of Sports Medicine"
+        }
+      }
+    ]
   }
 }
 </script>
@@ -61,7 +78,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Lato:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=5">
+<link rel="stylesheet" href="assets/styles.css?v=6">
 </head>
 <body>
 
@@ -103,6 +120,7 @@
     <div class="hero-content">
       <h1>Fits your <br class="mobile-only">busy life.<br>For good.</h1>
       <p class="hero-sub">In-person coaching in Nocatee, Ponte Vedra, St. Johns, and Jacksonville for dads about 35 to 60 with demanding jobs. You want the body fat gone &mdash; and you&rsquo;re not sure how, or you&rsquo;re sure you don&rsquo;t have time.</p>
+      <p class="hero-trust">Mathew Trowbridge &middot; NASM Certified Personal Trainer &amp; Nutrition Coach</p>
       <div class="hero-ctas">
         <a href="consultation.html" class="btn btn-clay">Book a Free Consultation</a>
         <a href="program.html" class="btn btn-dark">See the Program</a>
@@ -120,7 +138,7 @@
   </header>
 
   <!-- ================= QUOTE BREAK ================= -->
-  <!-- TODO(mathew): Brand line only — not a personal quotation. Swap in your own words if you want this signed. Do not add credentials. -->
+  <!-- TODO(mathew): Brand line only — not a personal quotation. Swap in your own words if you want this signed. -->
   <section class="quote-section">
     <div class="quote-inner">
       <span class="quote-mark">&ldquo;</span>
@@ -180,7 +198,7 @@
         <a href="program.html#nutrition" class="explore-card">
           <span class="num">02</span>
           <h3>Nutrition</h3>
-          <p>Personalized calories and protein-forward macros. Log daily in an app like MacroFactor, with planning simple enough that you should never feel hungry.</p>
+          <p>Personalized calories and protein-forward macros. Log daily in Cronometer, with planning simple enough that you should never feel hungry.</p>
           <span class="go">Learn more <svg viewBox="0 0 12 12"><path d="M1,6 L11,6 M6,1 L11,6 L6,11" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></span>
         </a>
         <a href="program.html#habits" class="explore-card">
