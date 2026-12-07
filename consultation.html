@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Lato:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=5">
+<link rel="stylesheet" href="assets/styles.css?v=8">
 </head>
 <body>
 
@@ -34,8 +34,7 @@
   <nav class="nav">
     <div class="nav-inner">
       <a href="index.html" class="brand">
-        <img src="assets/logo-symbol.png" alt="For Good symbol">
-        <span>for good<small>PERSONAL TRAINING</small></span>
+        <img src="assets/logo-full.png" alt="ForGood Personal Training" width="929" height="720">
       </a>
       <ul class="nav-links">
         <li><a href="program.html">The Program</a></li>
@@ -78,8 +77,8 @@
     <div class="wrap consult-grid">
 
       <div class="consult-info">
-        <h2>What to expect</h2>
-        <p>You&rsquo;ll get a straight conversation about your goals, your schedule, and where you&rsquo;re starting from. Coaching is in person at your gym, home, a private studio or outdoors across Nocatee, Ponte Vedra, St. Johns, and the Jacksonville Beaches.</p>
+        <h2>Want to learn more?</h2>
+        <p>Complete the form to schedule a FREE consultation. We can meet in person or schedule a call to discuss the program and what you are looking to accomplish. We&rsquo;ll ensure the program is a good fit and we are fully aligned on your goals and expectations before we proceed with onboarding.</p>
         <ul class="vault-list">
           <li><span class="dot"></span>A short call, about your week and what you want to change</li>
           <li><span class="dot"></span>We&rsquo;ll ask about schedule, training history, and how eating works now</li>
@@ -128,9 +127,9 @@
             <label for="interest">What are you interested in?</label>
             <select id="interest" name="Interested in" data-fs-field>
               <option value="Not sure yet">Not sure yet</option>
-              <option value="Foundations ($299/mo, ongoing)">Foundations ($299/mo, ongoing)</option>
+              <option value="Foundations ($249/mo, ongoing)">Foundations ($249/mo, ongoing)</option>
               <option value="All-In (3-month commitment, $1,000/mo or $2,500 upfront)">All-In (3-month commitment, $1,000/mo or $2,500 upfront)</option>
-              <option value="For Good ($199/mo, after All-In or Foundations)">For Good ($199/mo, after All-In or Foundations)</option>
+              <option value="ForGood ($199/mo, after All-In or Foundations)">ForGood ($199/mo, after All-In or Foundations)</option>
               <option value="Just have a question">Just have a question</option>
             </select>
           </div>
@@ -155,8 +154,7 @@
       <div class="foot-top">
         <div class="foot-brand">
           <div class="foot-mark">
-            <img src="assets/logo-symbol.png" alt="For Good symbol">
-            <span>for good</span>
+            <img src="assets/logo-full.png" alt="ForGood Personal Training" width="929" height="720">
           </div>
           <p>In-person training at your gym, home, a private studio or outdoors across Nocatee, Ponte Vedra, St. Johns, and the Jacksonville Beaches.</p>
         </div>
@@ -184,7 +182,7 @@
           </ul>
         </div>
       </div>
-      <p class="disclaimer">Personal training and nutrition coaching are not medical advice and are not a substitute for care from your physician. Consult your doctor before starting an exercise or nutrition program, especially if you have a medical condition or take medication.</p>
+      <p class="disclaimer">ForGood Personal Training provides fitness and nutrition coaching, not medical care. Consult your doctor before starting any exercise or nutrition program.</p>
       <div class="foot-bottom">
         <span>&copy; 2026 ForGood Personal Training</span>
         <span>Your gym, home, a private studio or outdoors.</span>
@@ -205,9 +203,9 @@
     (function () {
       var params = new URLSearchParams(window.location.search);
       var tierMap = {
-        foundations: 'Foundations ($299/mo, ongoing)',
+        foundations: 'Foundations ($249/mo, ongoing)',
         allin: 'All-In (3-month commitment, $1,000/mo or $2,500 upfront)',
-        forgood: 'For Good ($199/mo, after All-In or Foundations)',
+        forgood: 'ForGood ($199/mo, after All-In or Foundations)',
         question: 'Just have a question'
       };
       var tier = params.get('tier');
