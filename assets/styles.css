@@ -387,6 +387,8 @@ section{padding:110px var(--edge);}
 .onboard-grid{display:grid; grid-template-columns:repeat(6,1fr); gap:20px;}
 .onboard-grid .feature-row:nth-child(-n+3){grid-column:span 2;}
 .onboard-grid .feature-row:nth-child(n+4){grid-column:span 3;}
+.onboard-grid.six{grid-template-columns:repeat(3,1fr);}
+.onboard-grid.six .feature-row{grid-column:auto;}
 
 .owner-todo, .story-todo{
   background:#fff6ea;
@@ -675,8 +677,10 @@ footer{
   .foot-top{grid-template-columns:1fr 1fr; gap:32px;}
   .explore-grid{grid-template-columns:1fr;}
   .feature-rows{grid-template-columns:1fr;}
-  .onboard-grid{grid-template-columns:1fr;}
-  .onboard-grid .feature-row{grid-column:auto;}
+  .onboard-grid,
+  .onboard-grid.six{grid-template-columns:1fr;}
+  .onboard-grid .feature-row,
+  .onboard-grid.six .feature-row{grid-column:auto;}
   .pricing-grid{grid-template-columns:1fr; max-width:420px; margin:0 auto;}
   .price-card.featured{transform:none;}
   .program-arc{flex-direction:column; gap:20px; align-items:stretch;}
