@@ -381,16 +381,7 @@ section{padding:110px var(--edge);}
 .feature-row h3{font-size:1.08rem; font-weight:700; margin-bottom:10px;}
 .feature-row p{font-size:0.94rem; color:#5b6a6f; line-height:1.55;}
 
-.health-note{
-  margin-top:28px;
-  background:var(--white);
-  border-radius:18px;
-  padding:28px 26px;
-  border:1px solid rgba(46,58,63,0.08);
-}
 .mobile-only{display:none;}
-.health-note h3{font-size:1.08rem; font-weight:700; margin-bottom:10px;}
-.health-note p{font-size:0.98rem; color:#5b6a6f; line-height:1.65;}
 
 .onboarding{background:var(--white);}
 .onboard-grid{display:grid; grid-template-columns:repeat(6,1fr); gap:20px;}
@@ -429,6 +420,13 @@ section{padding:110px var(--edge);}
 }
 .cta-inner h2{color:var(--white); font-size:clamp(1.8rem,3vw,2.5rem); max-width:16ch;}
 .cta-inner p{color:var(--sandy-shore); margin-top:12px; max-width:44ch; font-size:1.02rem;}
+.cta-inner p.cta-disclaimer{
+  margin-top:14px;
+  font-size:0.82rem;
+  line-height:1.55;
+  color:rgba(234,217,198,0.72);
+  max-width:46ch;
+}
 .cta-actions{display:flex; gap:16px; flex-wrap:wrap;}
 
 /* ---------- FOOTER ---------- */
