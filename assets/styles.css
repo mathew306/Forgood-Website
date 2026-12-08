@@ -214,6 +214,7 @@ button{font-family:inherit;}
 .page-hero-inner{max-width:var(--max); margin:0 auto; position:relative; z-index:2;}
 .page-hero h1{color:var(--white); font-weight:800; font-size:clamp(2.3rem,4.6vw,3.6rem); letter-spacing:-0.01em;}
 .page-hero p{margin-top:16px; max-width:46ch; color:var(--sandy-shore); font-size:1.1rem; line-height:1.6; font-weight:300;}
+.page-hero p .keep{white-space:nowrap;}
 .page-hero .credential-line{
   margin-top:18px;
   max-width:none;
@@ -258,6 +259,11 @@ section{padding:110px var(--edge);}
   display:block; font-family:var(--font-head); font-weight:800; font-size:0.8rem;
   letter-spacing:0.02em; color:var(--sunset-clay); margin-bottom:12px;
 }
+.coach-credential .keep,
+.stool-title .keep,
+.about-quote .keep{white-space:nowrap;}
+.quote-inner p.quote.about-quote{text-wrap:balance; max-width:18em;}
+.quote-inner:has(.about-quote) .quote-sign .name{white-space:nowrap;}
 
 /* ---------- PROGRAM TABS (in-page quick nav on program.html) ---------- */
 .program-tabs{display:flex; gap:12px; flex-wrap:wrap; margin-top:32px;}
@@ -365,6 +371,8 @@ section{padding:110px var(--edge);}
   font-family:var(--font-head); font-weight:700; font-size:1.1rem;
 }
 .split-copy h2, .split-copy h3{font-size:clamp(1.5rem,2.4vw,1.9rem); font-weight:700; margin-bottom:14px;}
+.split-copy h2.coach-name{font-size:clamp(1.45rem, 2.1vw, 1.625rem);}
+.split-copy h2.coach-name .coach-role{white-space:nowrap;}
 .split-copy p{color:#5b6a6f; font-size:1.05rem; line-height:1.7; margin-bottom:16px; max-width:56ch;}
 .split-copy p:last-of-type{margin-bottom:0;}
 
@@ -689,6 +697,8 @@ footer{
 }
 @media (max-width:600px){
   .brand img{height:46px;}
+  .page-hero h1{font-size:2rem;}
+  .section-head h2.stool-title{font-size:1.4rem;}
   .foot-brand .foot-mark img{height:52px;}
   .mobile-only{display:inline;}
   .hero h1{font-size:2.35rem; max-width:none;}
