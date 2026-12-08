@@ -365,6 +365,8 @@ section{padding:110px var(--edge);}
   font-family:var(--font-head); font-weight:700; font-size:1.1rem;
 }
 .split-copy h2, .split-copy h3{font-size:clamp(1.5rem,2.4vw,1.9rem); font-weight:700; margin-bottom:14px;}
+.split-copy h2.coach-name{font-size:clamp(1.45rem, 2.1vw, 1.625rem);}
+.split-copy h2.coach-name .coach-role{white-space:nowrap;}
 .split-copy p{color:#5b6a6f; font-size:1.05rem; line-height:1.7; margin-bottom:16px; max-width:56ch;}
 .split-copy p:last-of-type{margin-bottom:0;}
 
